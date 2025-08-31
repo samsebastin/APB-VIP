@@ -1,0 +1,35 @@
+
+
+package apb_vip_pkg;
+
+	`include "uvm_macros.svh"
+	
+	import uvm_pkg::*;
+	
+	`include "master_config.sv"
+	`include "slave_config.sv"
+	
+	`include "env_config.sv"
+	
+	`include "master_transaction.sv"
+	`include "master_sequence.sv"
+	`include "master_driver.sv"
+	`include "master_monitor.sv"
+	`include "master_sequencer.sv"
+	`include "master_agent.sv"
+	`include "master_agent_top.sv"
+	
+	`include "slave_transaction.sv"
+	`include "slave_sequence.sv"
+	`include "slave_driver.sv"
+	`include "slave_monitor.sv"
+	`include "slave_sequencer.sv"
+	`include "slave_agent.sv"
+	`include "slave_agent_top.sv"
+	
+	`include "scoreboard.sv"
+	`include "environment.sv"
+	`include "test.sv"
+	
+endpackage
+
